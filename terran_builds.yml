@@ -12,7 +12,7 @@ BuildChoices:
         BotName: Test
         Cycle:
 #            - WorkerRush
-            - WorkerRushFast
+#            - WorkerRushFast
 #            - MightBeAWorkerRush
 #            - ProxyMarine
 #            - ProxyReaperWithPf
@@ -22,12 +22,16 @@ BuildChoices:
 #            - Reapers
 #            - BattleCruiserRush
 #            - ThorDrop
+#            - CloakBanshee
+            - BunkerRush
 
     Protoss:
         BotName: ProtossRace
         Cycle:
             - ProxyReaperWithPf
             - MassMine
+            - CloakBanshee
+            - BunkerRush
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -42,6 +46,8 @@ BuildChoices:
         Cycle:
             - ProxyReaperWithPf
             - MassMine
+            - CloakBanshee
+            - BunkerRush
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -56,6 +62,8 @@ BuildChoices:
         Cycle:
             - ProxyReaperWithPf
             - MassMine
+            - CloakBanshee
+            - BunkerRush
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -70,6 +78,8 @@ BuildChoices:
         Cycle:
             - ProxyReaperWithPf
             - MassMine
+            - CloakBanshee
+            - BunkerRush
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -80,6 +90,42 @@ BuildChoices:
             - WorkerRush
 
 Builds:
+    # the second starport's techlab is added in `bot/openings/cloak_banshee.py`
+    CloakBanshee:
+      ConstantWorkerProductionTill: 0
+      PersistentWorker: False
+      OpeningBuildOrder:
+        - 12 supply
+        - 12 scv *2
+        - 14 barracks
+        - 14 gas
+        - 14 scv
+        - 14 gas
+        - 14 scv
+        - 0 marine
+        - 0 orbital
+        - 0 factory
+        - 0 scv
+        - 0 barrackstechlab
+        - 0 supply
+        - 0 starport
+        - 0 scv
+        - 0 marine
+        - 0 starport
+        - 0 scv
+        - 0 addonswap starport barrackstechlab
+        - 0 banshee
+        - 0 bansheecloak
+
+    # bunkers at the enemy natural are handled in `bot/openings/bunker_rush.py`
+    BunkerRush:
+      ConstantWorkerProductionTill: 0
+      PersistentWorker: False
+      OpeningBuildOrder:
+        - 12 scv
+        - 13 supplydepot
+        - 13 scv
+
     Turtle:
       ConstantWorkerProductionTill: 60
       PersistentWorker: False

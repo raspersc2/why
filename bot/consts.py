@@ -43,6 +43,7 @@ COMMON_UNIT_IGNORE_TYPES: set[UnitID] = {
 }
 
 UNIT_TYPE_TO_NUM_REPAIRERS: dict[UnitID, int] = {
+    UnitID.BANSHEE: 2,
     UnitID.BUNKER: 4,
     UnitID.SUPPLYDEPOT: 3,
     UnitID.BARRACKS: 2,
