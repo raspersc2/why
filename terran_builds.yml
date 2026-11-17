@@ -28,10 +28,10 @@ BuildChoices:
     Protoss:
         BotName: ProtossRace
         Cycle:
-            - ProxyReaperWithPf
-            - MassMine
             - CloakBanshee
             - BunkerRush
+            - ProxyReaperWithPf
+            - MassMine
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -44,10 +44,10 @@ BuildChoices:
     Random:
         BotName: RandomRace
         Cycle:
-            - ProxyReaperWithPf
-            - MassMine
             - CloakBanshee
             - BunkerRush
+            - ProxyReaperWithPf
+            - MassMine
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -60,10 +60,10 @@ BuildChoices:
     Terran:
         BotName: TerranRace
         Cycle:
-            - ProxyReaperWithPf
-            - MassMine
             - CloakBanshee
             - BunkerRush
+            - ProxyReaperWithPf
+            - MassMine
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
@@ -76,10 +76,10 @@ BuildChoices:
     Zerg:
         BotName: ZergRace
         Cycle:
-            - ProxyReaperWithPf
-            - MassMine
             - CloakBanshee
             - BunkerRush
+            - ProxyReaperWithPf
+            - MassMine
             - ProxyMarauder
             - WorkerRushFast
             - Reapers
