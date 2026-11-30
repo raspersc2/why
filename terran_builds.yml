@@ -28,8 +28,6 @@ BuildChoices:
     Protoss:
         BotName: ProtossRace
         Cycle:
-            - CloakBanshee
-            - BunkerRush
             - ProxyReaperWithPf
             - MassMine
             - ProxyMarauder
@@ -40,12 +38,12 @@ BuildChoices:
             - BattleCruiserRush
             - ThorDrop
             - WorkerRush
+            - CloakBanshee
+            - BunkerRush
 
     Random:
         BotName: RandomRace
         Cycle:
-            - CloakBanshee
-            - BunkerRush
             - ProxyReaperWithPf
             - MassMine
             - ProxyMarauder
@@ -56,12 +54,12 @@ BuildChoices:
             - BattleCruiserRush
             - ThorDrop
             - WorkerRush
+            - CloakBanshee
+            - BunkerRush
 
     Terran:
         BotName: TerranRace
         Cycle:
-            - CloakBanshee
-            - BunkerRush
             - ProxyReaperWithPf
             - MassMine
             - ProxyMarauder
@@ -72,12 +70,11 @@ BuildChoices:
             - BattleCruiserRush
             - ThorDrop
             - WorkerRush
-
+            - CloakBanshee
+            - BunkerRush
     Zerg:
         BotName: ZergRace
         Cycle:
-            - CloakBanshee
-            - BunkerRush
             - ProxyReaperWithPf
             - MassMine
             - ProxyMarauder
@@ -88,6 +85,8 @@ BuildChoices:
             - BattleCruiserRush
             - ThorDrop
             - WorkerRush
+            - CloakBanshee
+            - BunkerRush
 
 Builds:
     # the second starport's techlab is added in `bot/openings/cloak_banshee.py`
